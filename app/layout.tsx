@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Footer from "../app/(layout)/Footer"
 import Header from "../app/(layout)/Header"
+import PageTransition from "../app/(components)/PageTransition"
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -27,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <Header/>
-        {children}
+        <PageTransition>{children}</PageTransition>
       <Footer/>
         </body>
     </html>
